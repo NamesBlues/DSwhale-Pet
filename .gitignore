@@ -1,0 +1,11 @@
+.venv/
+.build-venv/
+__pycache__/
+*.pyc
+tools/preview.png
+
+# 打包中间产物与产物
+PYqt5_pet/build/
+PYqt5_pet/dist/
+3d_pet/build/
+3d_pet/dist/
